@@ -96,6 +96,11 @@ An interactive dashboard provides:
 * 🔝 Top Performing Products
 
 ---
+## 📂 Data Output
+
+The streaming pipeline generates data continuously in micro-batches using Apache Spark Structured Streaming. As a result, the system produced over **2005 CSV files** in the output directory, each representing a processed batch of real-time events. These files collectively capture incremental sales data, including product details, pricing, and timestamps.
+
+For downstream analysis and visualization, all generated files were programmatically merged into a single consolidated dataset (`final.csv`). This approach simulates real-world data lake behavior, where large-scale streaming systems store data in partitioned files before aggregation and consumption by analytics tools like Tableau.
 
 ## 📊 Dashboard Highlights
 
